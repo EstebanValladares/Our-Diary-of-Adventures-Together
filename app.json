@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Diario de Aventuras MX",
+    "slug": "our-diary-of-adventures-together",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Permite seleccionar fotos de tus viajes a Pueblos Mágicos para colocarlas dentro del mapa.",
+        "NSCameraUsageDescription": "Permite tomar fotos durante tus viajes para guardarlas en el mapa."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FAF7F2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permite seleccionar fotos de tus viajes para darles la forma de cada ciudad.",
+          "cameraPermission": "Permite tomar fotos de tus viajes para guardarlas en tu diario."
+        }
+      ],
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Permite detectar tu ciudad actual para anclar tu zona en el diario."
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
